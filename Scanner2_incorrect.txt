@@ -1,0 +1,8 @@
+program bad ;
+variable integer x1 , y ;
+constant 3m = 5 ;
+begin
+  y = 3 @ 4 ;
+  x = y $ 2 ;
+  y := 7 ;
+end .

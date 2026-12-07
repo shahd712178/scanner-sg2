@@ -1,0 +1,18 @@
+program test ;
+variable integer x , abc , x1y ;
+variable real r ;
+variable boolean flag ;
+variable char ch ;
+constant n = 10 ;
+constant limit = 2026 ;
+begin
+  x = 5 ;
+  abc = ( x * 2 + 2ffd3 ) / 4 - 1x52 ;
+  r = 3 . 14 ;
+  ch = ' z ' ;
+  flag = not flag and x < n or abc > 3 ;
+  for x = 1 ; x < n ; x = x + 1 do
+  begin
+    abc = abc + x ;
+  end
+end .
